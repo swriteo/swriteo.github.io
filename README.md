@@ -1,6 +1,6 @@
 # Swriteo User Guide
 
-This is the repository of the user guide for [Swriteo](https://swriteo.com), a writing and notes app for Android + Web.
+This is the repository of the user guide for [Swriteo](https://swriteo.com), an offline-first writing and notes app for Android.
 
 
 ## Contributing
