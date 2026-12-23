@@ -6,9 +6,9 @@
 Swriteo
 =======
 
-Swriteo is a writing and notes app for Android + Web.
+Swriteo is an offline-first writing and notes app for Android.
 
-Currently, Swriteo runs on mobile phones and tablets running Android 7+ and is available for download from the Google Play store. There is also a web companion version that runs in modern browsers. Wherever there is a feature that is Android-only, it will be noted in this guide.
+Currently, Swriteo runs on mobile phones and tablets running Android 7+ and is available for download from the Google Play store.
 
 For support or feature requests please email hi@swriteo.com.
 
